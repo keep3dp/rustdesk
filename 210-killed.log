@@ -1,0 +1,32 @@
+[1797524720.73] LOGIN ok Linux privacy_feature True impls [['privacy_mode_impl_linux', 'privacy_mode_impl_mag_tip']] displays ['1024x768']
+[1797524723.73] DONE 1 login
+[1797524724.18] PRIVACY PrvOnSucceeded '' privacy_mode_impl_linux
+[1797524724.18] PRIVACY reply in 0.05s
+[1797524724.18] DONE 2 on
+SCREEN killed-on BLACK CRC samples=108 unique=2 top=    108 0x4c4126bf       1  
+INPUT killed-on: 0 physical events reached a reader
+16:25:29.797401448
+[1797524729.80] EOF peer closed the connection
+[1797524729.80] NOCONN pump 2
+[1797524729.80] DONE 3 pump 2
+INPUT killed-2s: 2 physical events reached a reader
+SCREEN killed-5s SHOWN CRC samples=106 unique=4 top=     63 0xd7270eca      25 0xc077ef86      18 0xa00372be 
+[1797524739.36] DONE 4 close
+182521 sudo -E XDG_RUNTIME_DIR=/run/user/1000 -u alice /usr/share/rustdesk/rustdesk --server
+182523 /usr/share/rustdesk/rustdesk --server
+[2026-12-17 15:23:25.908647 +00:00] INFO [src/server/uinput/privacy.rs:63] Privacy mode: released local input
+[2026-12-17 15:23:44.300016 +00:00] INFO [src/server/uinput/privacy.rs:47] Privacy mode: blocked 3 local input devices
+[2026-12-17 15:23:49.897841 +00:00] INFO [src/server/uinput/privacy.rs:63] Privacy mode: released local input
+[2026-12-17 15:24:10.146037 +00:00] INFO [src/server/uinput/privacy.rs:47] Privacy mode: blocked 3 local input devices
+[2026-12-17 15:24:16.141521 +00:00] INFO [src/server/uinput/privacy.rs:63] Privacy mode: released local input
+[2026-12-17 15:28:07.921015 +00:00] INFO [src/server/uinput/privacy.rs:47] Privacy mode: blocked 3 local input devices
+[2026-12-17 15:28:19.611230 +00:00] INFO [src/server/uinput/privacy.rs:63] Privacy mode: released local input
+[2026-12-17 15:28:37.860022 +00:00] INFO [src/server/uinput/privacy.rs:47] Privacy mode: blocked 3 local input devices
+[2026-12-17 15:28:43.497430 +00:00] INFO [src/server/uinput/privacy.rs:63] Privacy mode: released local input
+[2026-12-17 15:29:03.859012 +00:00] INFO [src/server/uinput/privacy.rs:47] Privacy mode: blocked 3 local input devices
+[2026-12-17 15:29:09.754335 +00:00] INFO [src/server/uinput/privacy.rs:63] Privacy mode: released local input
+[2026-12-17 15:49:16.496998 +00:00] INFO [src/server/uinput/privacy.rs:66] Privacy mode: blocked 3 local input devices
+[2026-12-17 15:49:28.334895 +00:00] INFO [src/server/uinput/privacy.rs:84] Privacy mode: released local input
+[2026-12-17 16:24:54.394022 +00:00] INFO [src/server/uinput/privacy.rs:66] Privacy mode: blocked 3 local input devices
+[2026-12-17 16:25:06.016530 +00:00] INFO [src/server/uinput/privacy.rs:84] Privacy mode: released local input
+exit=0 16:25:42
