@@ -1,0 +1,52 @@
+### base
+SCREEN base SHOWN mean=0.50408
+INPUT base: 2 physical events reached a reader
+no picker answered
+[1797524710.48] LOGIN ok Linux privacy_feature True impls [['privacy_mode_impl_linux', 'privacy_mode_impl_mag_tip']] displays ['1024x768']
+[1797524713.48] DONE 1 login
+[1797524720.97] FRAME base 1024x768 mean=0.4818 age=0.1s frames 23
+[1797524720.97] DONE 2 shot base
+### on
+[1797524721.13] PRIVACY PrvOnSucceeded '' privacy_mode_impl_linux
+[1797524721.13] PRIVACY reply in 0.10s
+[1797524721.13] DONE 3 on
+SCREEN on BLACK mean=2.7844e-05
+[1797524724.13] FRAME on 1024x768 mean=0.4818 age=0.1s frames 44
+[1797524724.13] DONE 4 shot on
+INPUT on: 0 physical events reached a reader
+INPUT on: 0 events of a foreign uinput keyboard reached a reader
+### off
+[1797524731.21] PRIVACY PrvOffSucceeded '' privacy_mode_impl_linux
+[1797524731.21] PRIVACY reply in 0.05s
+[1797524731.21] DONE 5 off
+SCREEN off SHOWN mean=0.503906
+[1797524734.58] FRAME off 1024x768 mean=0.4818 age=0.1s frames 65
+[1797524734.58] DONE 6 shot off
+INPUT off: 2 physical events reached a reader
+[1797524736.79] DONE 7 close
+[2026-12-17 15:18:54.527955 +00:00] INFO [src/platform/mod.rs:142] new wakelock, require display on: true
+[2026-12-17 15:21:05.207025 +00:00] INFO [src/privacy_mode/linux/kwin.rs:38] Privacy mode: unavailable on KWin with DRM screen capture
+[2026-12-17 15:21:05.207502 +00:00] INFO [src/platform/mod.rs:142] new wakelock, require display on: true
+[2026-12-17 15:21:05.285027 +00:00] INFO [src/server/connection.rs:5114] Option update: OptionMessage { image_quality: NotSet, lock_after_session_end: NotSet, show_remote_cursor: NotSet, privacy_mode: NotSet, block_input: NotSet, custom_image_quality: 0, disable_audio: Yes, disable_clipboard: NotSet, enable_file_transfer: NotSet, supported_decoding: MessageField(Some(SupportedDecoding { ability_vp9: 0, ability_h264: 0, ability_h265: 0, prefer: VP8, ability_vp8: 1, ability_av1: 0, i444: MessageField(None), prefer_chroma: I420, special_fields: SpecialFields { unknown_fields: UnknownFields { fields: None }, cached_size: CachedSize { size: 0 } } })), custom_fps: 0, disable_keyboard: NotSet, follow_remote_cursor: NotSet, follow_remote_window: NotSet, disable_camera: NotSet, terminal_persistent: NotSet, show_my_cursor: NotSet, special_fields: SpecialFields { unknown_fields: UnknownFields { fields: None }, cached_size: CachedSize { size: 0 } } }
+[2026-12-17 15:21:08.689289 +00:00] INFO [src/server/connection.rs:6962] drop wakelock
+[2026-12-17 15:28:05.283908 +00:00] INFO [src/platform/mod.rs:142] new wakelock, require display on: true
+[2026-12-17 15:29:26.859706 +00:00] INFO [src/platform/mod.rs:142] new wakelock, require display on: true
+[2026-12-17 15:31:40.606989 +00:00] INFO [src/privacy_mode/linux/kwin.rs:38] Privacy mode: unavailable on KWin with DRM screen capture
+[2026-12-17 15:31:40.607498 +00:00] INFO [src/platform/mod.rs:142] new wakelock, require display on: true
+[2026-12-17 15:31:40.683069 +00:00] INFO [src/server/connection.rs:5114] Option update: OptionMessage { image_quality: NotSet, lock_after_session_end: NotSet, show_remote_cursor: NotSet, privacy_mode: NotSet, block_input: NotSet, custom_image_quality: 0, disable_audio: Yes, disable_clipboard: NotSet, enable_file_transfer: NotSet, supported_decoding: MessageField(Some(SupportedDecoding { ability_vp9: 0, ability_h264: 0, ability_h265: 0, prefer: VP8, ability_vp8: 1, ability_av1: 0, i444: MessageField(None), prefer_chroma: I420, special_fields: SpecialFields { unknown_fields: UnknownFields { fields: None }, cached_size: CachedSize { size: 0 } } })), custom_fps: 0, disable_keyboard: NotSet, follow_remote_cursor: NotSet, follow_remote_window: NotSet, disable_camera: NotSet, terminal_persistent: NotSet, show_my_cursor: NotSet, special_fields: SpecialFields { unknown_fields: UnknownFields { fields: None }, cached_size: CachedSize { size: 0 } } }
+[2026-12-17 15:32:21.033303 +00:00] INFO [src/server/connection.rs:6962] drop wakelock
+[2026-12-17 15:49:15.740090 +00:00] INFO [src/platform/mod.rs:142] new wakelock, require display on: true
+[2026-12-17 15:50:38.575502 +00:00] INFO [src/platform/mod.rs:142] new wakelock, require display on: true
+[2026-12-17 15:52:53.509587 +00:00] INFO [src/privacy_mode/linux/kwin.rs:38] Privacy mode: unavailable on KWin with DRM screen capture
+[2026-12-17 15:52:53.509968 +00:00] INFO [src/platform/mod.rs:142] new wakelock, require display on: true
+[2026-12-17 15:52:53.588429 +00:00] INFO [src/server/connection.rs:5114] Option update: OptionMessage { image_quality: NotSet, lock_after_session_end: NotSet, show_remote_cursor: NotSet, privacy_mode: NotSet, block_input: NotSet, custom_image_quality: 0, disable_audio: Yes, disable_clipboard: NotSet, enable_file_transfer: NotSet, supported_decoding: MessageField(Some(SupportedDecoding { ability_vp9: 0, ability_h264: 0, ability_h265: 0, prefer: VP8, ability_vp8: 1, ability_av1: 0, i444: MessageField(None), prefer_chroma: I420, special_fields: SpecialFields { unknown_fields: UnknownFields { fields: None }, cached_size: CachedSize { size: 0 } } })), custom_fps: 0, disable_keyboard: NotSet, follow_remote_cursor: NotSet, follow_remote_window: NotSet, disable_camera: NotSet, terminal_persistent: NotSet, show_my_cursor: NotSet, special_fields: SpecialFields { unknown_fields: UnknownFields { fields: None }, cached_size: CachedSize { size: 0 } } }
+[2026-12-17 15:53:33.876261 +00:00] INFO [src/server/connection.rs:6962] drop wakelock
+[2026-12-17 16:16:36.444207 +00:00] INFO [src/platform/mod.rs:142] new wakelock, require display on: true
+[2026-12-17 16:18:26.213937 +00:00] INFO [src/platform/mod.rs:142] new wakelock, require display on: true
+[2026-12-17 16:21:15.044239 +00:00] INFO [src/platform/mod.rs:142] new wakelock, require display on: true
+[2026-12-17 16:21:20.024914 +00:00] INFO [src/server/connection.rs:5114] Option update: OptionMessage { image_quality: NotSet, lock_after_session_end: NotSet, show_remote_cursor: NotSet, privacy_mode: NotSet, block_input: NotSet, custom_image_quality: 0, disable_audio: Yes, disable_clipboard: NotSet, enable_file_transfer: NotSet, supported_decoding: MessageField(Some(SupportedDecoding { ability_vp9: 0, ability_h264: 0, ability_h265: 0, prefer: VP8, ability_vp8: 1, ability_av1: 0, i444: MessageField(None), prefer_chroma: I420, special_fields: SpecialFields { unknown_fields: UnknownFields { fields: None }, cached_size: CachedSize { size: 0 } } })), custom_fps: 0, disable_keyboard: NotSet, follow_remote_cursor: NotSet, follow_remote_window: NotSet, disable_camera: NotSet, terminal_persistent: NotSet, show_my_cursor: NotSet, special_fields: SpecialFields { unknown_fields: UnknownFields { fields: None }, cached_size: CachedSize { size: 0 } } }
+[2026-12-17 16:21:38.507457 +00:00] INFO [src/server/connection.rs:6962] drop wakelock
+[2026-12-17 16:25:09.562314 +00:00] INFO [src/platform/mod.rs:142] new wakelock, require display on: true
+[2026-12-17 16:25:10.459794 +00:00] INFO [src/server/connection.rs:5114] Option update: OptionMessage { image_quality: NotSet, lock_after_session_end: NotSet, show_remote_cursor: NotSet, privacy_mode: NotSet, block_input: NotSet, custom_image_quality: 0, disable_audio: Yes, disable_clipboard: NotSet, enable_file_transfer: NotSet, supported_decoding: MessageField(Some(SupportedDecoding { ability_vp9: 0, ability_h264: 0, ability_h265: 0, prefer: VP8, ability_vp8: 1, ability_av1: 0, i444: MessageField(None), prefer_chroma: I420, special_fields: SpecialFields { unknown_fields: UnknownFields { fields: None }, cached_size: CachedSize { size: 0 } } })), custom_fps: 0, disable_keyboard: NotSet, follow_remote_cursor: NotSet, follow_remote_window: NotSet, disable_camera: NotSet, terminal_persistent: NotSet, show_my_cursor: NotSet, special_fields: SpecialFields { unknown_fields: UnknownFields { fields: None }, cached_size: CachedSize { size: 0 } } }
+[2026-12-17 16:25:36.782838 +00:00] INFO [src/server/connection.rs:6962] drop wakelock
+exit=0 16:25:39

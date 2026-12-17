@@ -1,14 +1,15 @@
-[1797522555.77] MSGBOX nook-nocancel-hasclose Wayland Please Select the screen to be shared(Operate on the peer side).
-[1797522585.77] EOF timed out
-[1797522585.77] DONE 1 login
-[1797522585.89] NOCONN shot base
-[1797522585.89] DONE 2 shot base
-[1797522585.90] NOCONN on
-[1797522585.90] DONE 3 on
-[1797522587.72] NOCONN shot on
-[1797522587.72] DONE 4 shot on
-[1797522595.04] NOCONN off
-[1797522595.04] DONE 5 off
-[1797522596.78] NOCONN shot off
-[1797522596.78] DONE 6 shot off
-[1797522598.60] DONE 7 close
+[1797524710.48] LOGIN ok Linux privacy_feature True impls [['privacy_mode_impl_linux', 'privacy_mode_impl_mag_tip']] displays ['1024x768']
+[1797524713.48] DONE 1 login
+[1797524720.97] FRAME base 1024x768 mean=0.4818 age=0.1s frames 23
+[1797524720.97] DONE 2 shot base
+[1797524721.13] PRIVACY PrvOnSucceeded '' privacy_mode_impl_linux
+[1797524721.13] PRIVACY reply in 0.10s
+[1797524721.13] DONE 3 on
+[1797524724.13] FRAME on 1024x768 mean=0.4818 age=0.1s frames 44
+[1797524724.13] DONE 4 shot on
+[1797524731.21] PRIVACY PrvOffSucceeded '' privacy_mode_impl_linux
+[1797524731.21] PRIVACY reply in 0.05s
+[1797524731.21] DONE 5 off
+[1797524734.58] FRAME off 1024x768 mean=0.4818 age=0.1s frames 65
+[1797524734.58] DONE 6 shot off
+[1797524736.79] DONE 7 close
