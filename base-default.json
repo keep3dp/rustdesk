@@ -1,20 +1,57 @@
 {
  "case": "default",
  "checks": {
-  "after_disconnect": {
-   "t": 5.03,
+  "baseline": {
+   "t": 4.103,
    "lctrl_down": false
   },
-  "after_disconnect_20s": {
-   "t": 25.034,
+  "control_down": {
+   "t": 5.108,
+   "lctrl_down": true
+  },
+  "control_up": {
+   "t": 6.113,
    "lctrl_down": false
+  },
+  "held": {
+   "t": 7.117,
+   "lctrl_down": true
+  },
+  "after_revoke": {
+   "t": 9.122,
+   "lctrl_down": true
+  },
+  "after_up_while_revoked": {
+   "t": 10.125,
+   "lctrl_down": true
+  },
+  "after_restore": {
+   "t": 12.132,
+   "lctrl_down": true
+  },
+  "after_restore_20s": {
+   "t": 32.136,
+   "lctrl_down": true
+  },
+  "released_after_s": null,
+  "after_long_wait": {
+   "t": 426.465,
+   "lctrl_down": true
+  },
+  "after_disconnect": {
+   "t": 431.469,
+   "lctrl_down": true
+  },
+  "after_disconnect_20s": {
+   "t": 451.473,
+   "lctrl_down": true
   }
  },
  "permissions": {
   "e2eA": []
  },
  "frames": {
-  "e2eA": 0
+  "e2eA": 71
  },
  "cm_clients": [
   {
@@ -32,28 +69,112 @@
    "watcher: LCtrl async state up at start"
   ],
   [
-   0.041,
+   0.179,
    "cm[0] server connected to the fake CM"
   ],
   [
-   0.041,
-   "cm[0] <- Login peer_id=e2eA keyboard=True authorized=False"
+   1.053,
+   "e2eA: logged in (show_remote_cursor=False)"
   ],
   [
-   1.026,
+   1.054,
+   "cm[0] <- Login peer_id=e2eA keyboard=True authorized=True"
+  ],
+  [
+   1.103,
+   "holder: e2eA; keyboard permission toggled for e2eA"
+  ],
+  [
+   4.108,
+   "check baseline: LCtrl up"
+  ],
+  [
+   4.108,
+   "e2eA: sent LCtrl down (map mode, chr 0x25)"
+  ],
+  [
+   4.134,
+   "watcher: LCtrl async state -> DOWN"
+  ],
+  [
+   5.112,
+   "check control_down: LCtrl DOWN"
+  ],
+  [
+   5.112,
+   "e2eA: sent LCtrl up (map mode, chr 0x25)"
+  ],
+  [
+   5.12,
+   "watcher: LCtrl async state -> up"
+  ],
+  [
+   6.116,
+   "check control_up: LCtrl up"
+  ],
+  [
+   6.116,
+   "e2eA: sent LCtrl down (map mode, chr 0x25)"
+  ],
+  [
+   6.142,
+   "watcher: LCtrl async state -> DOWN"
+  ],
+  [
+   7.121,
+   "check held: LCtrl DOWN"
+  ],
+  [
+   7.121,
+   "cm[0] -> {\"t\":\"SwitchPermission\",\"c\":{\"name\":\"keyboard\",\"enabled\":false}}"
+  ],
+  [
+   9.125,
+   "check after_revoke: LCtrl DOWN"
+  ],
+  [
+   9.125,
+   "e2eA: sent LCtrl up (map mode, chr 0x25)"
+  ],
+  [
+   10.132,
+   "check after_up_while_revoked: LCtrl DOWN"
+  ],
+  [
+   10.132,
+   "cm[0] -> {\"t\":\"SwitchPermission\",\"c\":{\"name\":\"keyboard\",\"enabled\":true}}"
+  ],
+  [
+   12.136,
+   "check after_restore: LCtrl DOWN"
+  ],
+  [
+   32.14,
+   "check after_restore_20s: LCtrl DOWN"
+  ],
+  [
+   32.145,
+   "LCtrl still down: waiting up to 420 s after it went down"
+  ],
+  [
+   426.469,
+   "check after_long_wait: LCtrl DOWN"
+  ],
+  [
+   427.118,
    "cm[0] <- Close"
   ],
   [
-   1.026,
+   427.118,
    "cm[0] socket closed"
   ],
   [
-   5.034,
-   "check after_disconnect: LCtrl up"
+   431.473,
+   "check after_disconnect: LCtrl DOWN"
   ],
   [
-   25.039,
-   "check after_disconnect_20s: LCtrl up"
+   451.48,
+   "check after_disconnect_20s: LCtrl DOWN"
   ]
  ]
 }

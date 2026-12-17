@@ -1,0 +1,96 @@
++ source /home/runner/w/src/e2e/stuckkeys/wl/common.sh
+++ W=/home/runner/w
+++ SRC=/home/runner/w/src
+++ OSPW=e2epass1
+++ RDPW=e2eRDpw7
+++ SSHO='-o StrictHostKeyChecking=no -o UserKnownHostsFile=/dev/null -o LogLevel=ERROR -o ConnectTimeout=5 -i /home/runner/w/vmkey'
++ rd_procs
++ vm 'ps -eo pid,user,args | grep -E "[r]ustdesk" | sed -E "s/--password [^ ]+/--password <x>/"'
++ ssh -o StrictHostKeyChecking=no -o UserKnownHostsFile=/dev/null -o LogLevel=ERROR -o ConnectTimeout=5 -i /home/runner/w/vmkey -p 2222 root@127.0.0.1 'ps -eo pid,user,args | grep -E "[r]ustdesk" | sed -E "s/--password [^ ]+/--password <x>/"'
+  15758 root     /usr/bin/rustdesk --service
+  15804 root     sudo -u alice -- env XDG_RUNTIME_DIR=/run/user/1000 DISPLAY=:0 XAUTHORITY=/run/user/1000/.mutter-Xwaylandauth.5JMD03 WAYLAND_DISPLAY=wayland-0 HOME=/home/alice DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1000/bus PULSE_LATENCY_MSEC=60 PIPEWIRE_LATENCY=1024/48000 TERM=xterm-256color /usr/share/rustdesk/rustdesk --server
+  15806 alice    /usr/share/rustdesk/rustdesk --server
+  15812 alice    /usr/share/rustdesk/rustdesk --tray
++ run_case default base ''
++ vm 'systemctl is-active rustdesk; ss -ltn | grep -c 21118'
++ ssh -o StrictHostKeyChecking=no -o UserKnownHostsFile=/dev/null -o LogLevel=ERROR -o ConnectTimeout=5 -i /home/runner/w/vmkey -p 2222 root@127.0.0.1 'systemctl is-active rustdesk; ss -ltn | grep -c 21118'
+active
+1
++ vm 'cd /root/e2e &&  E2E_KEYS=evdev E2E_CM_UID=$(id -u alice) RD_PW=e2eRDpw7 timeout 900 python3 case.py --case default --out /root/e2e/base-default.json'
++ echo 'case exit=0'
+case exit=0
++ vmcp root@127.0.0.1:/root/e2e/base-default.json /home/runner/w/out/
++ scp -o StrictHostKeyChecking=no -o UserKnownHostsFile=/dev/null -o LogLevel=ERROR -o ConnectTimeout=5 -i /home/runner/w/vmkey -P 2222 root@127.0.0.1:/root/e2e/base-default.json /home/runner/w/out/
++ echo 'RESULT base-default:'
+RESULT base-default:
++ grep -E ' (check |e2eA: socket closed|sent Close|LCtrl still)|SwitchPermission|sent LCtrl' /home/runner/w/out/base-default.txt
++ sed 's/^/RESULT base-default /'
+RESULT base-default     4.108 check baseline: LCtrl up
+RESULT base-default     4.108 e2eA: sent LCtrl down (map mode, chr 0x25)
+RESULT base-default     5.112 check control_down: LCtrl DOWN
+RESULT base-default     5.112 e2eA: sent LCtrl up (map mode, chr 0x25)
+RESULT base-default     6.116 check control_up: LCtrl up
+RESULT base-default     6.116 e2eA: sent LCtrl down (map mode, chr 0x25)
+RESULT base-default     7.121 check held: LCtrl DOWN
+RESULT base-default     7.121 cm[0] -> {"t":"SwitchPermission","c":{"name":"keyboard","enabled":false}}
+RESULT base-default     9.125 check after_revoke: LCtrl DOWN
+RESULT base-default     9.125 e2eA: sent LCtrl up (map mode, chr 0x25)
+RESULT base-default    10.132 check after_up_while_revoked: LCtrl DOWN
+RESULT base-default    10.132 cm[0] -> {"t":"SwitchPermission","c":{"name":"keyboard","enabled":true}}
+RESULT base-default    12.136 check after_restore: LCtrl DOWN
+RESULT base-default    32.140 check after_restore_20s: LCtrl DOWN
+RESULT base-default    32.145 LCtrl still down: waiting up to 420 s after it went down
+RESULT base-default   426.469 check after_long_wait: LCtrl DOWN
+RESULT base-default   431.473 check after_disconnect: LCtrl DOWN
+RESULT base-default   451.480 check after_disconnect_20s: LCtrl DOWN
++ tail -25 /home/runner/w/out/base-default.txt
+   10.132 check after_up_while_revoked: LCtrl DOWN
+   10.132 cm[0] -> {"t":"SwitchPermission","c":{"name":"keyboard","enabled":true}}
+   12.136 check after_restore: LCtrl DOWN
+   32.140 check after_restore_20s: LCtrl DOWN
+   32.145 LCtrl still down: waiting up to 420 s after it went down
+  426.469 check after_long_wait: LCtrl DOWN
+Exception in thread Thread-3 (reader):
+  427.118 cm[0] <- Close
+  427.118 cm[0] socket closed
+Traceback (most recent call last):
+  File "/usr/lib/python3.14/threading.py", line 1082, in _bootstrap_inner
+    self._context.run(self.run)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "/usr/lib/python3.14/threading.py", line 1024, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/e2e/case.py", line 396, in reader
+    self.send(msg)
+    ~~~~~~~~~^^^^^
+  File "/root/e2e/case.py", line 368, in send
+    self.sock.sendall(frame(msg.SerializeToString()))
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+OSError: [Errno 9] Bad file descriptor
+  431.473 check after_disconnect: LCtrl DOWN
+  451.480 check after_disconnect_20s: LCtrl DOWN
++ sed -E 's/\b[0-9]{9,10}\b/<id>/g'
++ cut -c1-300
++ vm 'journalctl -u rustdesk --no-pager --since "-10min" | grep -E "Receive close|panicked|uinput|Connection (opened|closed)|Change permission|Fixed" | grep -vE "audit|register_pk" | tail -30'
++ ssh -o StrictHostKeyChecking=no -o UserKnownHostsFile=/dev/null -o LogLevel=ERROR -o ConnectTimeout=5 -i /home/runner/w/vmkey -p 2222 root@127.0.0.1 'journalctl -u rustdesk --no-pager --since "-10min" | grep -E "Receive close|panicked|uinput|Connection (opened|closed)|Change permission|Fixed" | grep -vE "audit|register_pk" | tail -30'
++ cat /home/runner/w/out/journal-base-default.txt
+Dec 17 16:17:35 ubuntu rustdesk[12431]: [2026-12-17T16:17:35Z INFO  librustdesk::server::connection] #460 Connection closed: Reset by the peer
+Dec 17 16:19:29 ubuntu rustdesk[15450]: [2026-12-17T16:19:29Z INFO  librustdesk::server::uinput::service] start uinput mouse service
+Dec 17 16:19:29 ubuntu rustdesk[15450]: [2026-12-17T16:19:29Z INFO  librustdesk::server::uinput::service] start uinput control service
+Dec 17 16:19:29 ubuntu rustdesk[15450]: [2026-12-17T16:19:29Z INFO  librustdesk::server::uinput::service] start uinput keyboard service
+Dec 17 16:19:29 ubuntu rustdesk[15450]: [2026-12-17T16:19:29Z INFO  librustdesk::ipc] Started ipc_uinput_mouse server at path: /tmp/RustDesk-service/ipc_uinput_mouse
+Dec 17 16:19:29 ubuntu rustdesk[15450]: [2026-12-17T16:19:29Z INFO  librustdesk::ipc] Started ipc_uinput_control server at path: /tmp/RustDesk-service/ipc_uinput_control
+Dec 17 16:19:29 ubuntu rustdesk[15450]: [2026-12-17T16:19:29Z INFO  librustdesk::ipc] Started ipc_uinput_keyboard server at path: /tmp/RustDesk-service/ipc_uinput_keyboard
+Dec 17 16:19:29 ubuntu rustdesk[15450]: [2026-12-17T16:19:29Z INFO  librustdesk::server::uinput::service] Create uinput mouce with rng_x: (0, 1920), rng_y: (0, 1080)
+Dec 17 16:19:38 ubuntu rustdesk[15758]: [2026-12-17T16:19:38Z INFO  librustdesk::server::uinput::service] start uinput control service
+Dec 17 16:19:38 ubuntu rustdesk[15758]: [2026-12-17T16:19:38Z INFO  librustdesk::server::uinput::service] start uinput mouse service
+Dec 17 16:19:38 ubuntu rustdesk[15758]: [2026-12-17T16:19:38Z INFO  librustdesk::server::uinput::service] start uinput keyboard service
+Dec 17 16:19:39 ubuntu rustdesk[15758]: [2026-12-17T16:19:39Z INFO  librustdesk::ipc] Started ipc_uinput_keyboard server at path: /tmp/RustDesk-service/ipc_uinput_keyboard
+Dec 17 16:19:39 ubuntu rustdesk[15758]: [2026-12-17T16:19:39Z INFO  librustdesk::ipc] Started ipc_uinput_control server at path: /tmp/RustDesk-service/ipc_uinput_control
+Dec 17 16:19:39 ubuntu rustdesk[15758]: [2026-12-17T16:19:39Z INFO  librustdesk::ipc] Started ipc_uinput_mouse server at path: /tmp/RustDesk-service/ipc_uinput_mouse
+Dec 17 16:19:39 ubuntu rustdesk[15758]: [2026-12-17T16:19:39Z INFO  librustdesk::server::uinput::service] Create uinput mouce with rng_x: (0, 1920), rng_y: (0, 1080)
+Dec 17 16:19:49 ubuntu rustdesk[15758]: [2026-12-17T16:19:49Z INFO  librustdesk::server::uinput::service] Refresh uinput mouce with rng_x: (0, 1280), rng_y: (0, 800)
+Dec 17 16:19:55 ubuntu rustdesk[15806]: [2026-12-17T16:19:55Z INFO  librustdesk::server::connection] Change permission keyboard -> false
+Dec 17 16:19:58 ubuntu rustdesk[15806]: [2026-12-17T16:19:58Z INFO  librustdesk::server::connection] Change permission keyboard -> true
+Dec 17 16:26:55 ubuntu rustdesk[15806]: [2026-12-17T16:26:55Z INFO  librustdesk::server::connection] #1944 Connection closed: Reset by the peer
+exit=0 16:27:20
