@@ -1,9 +1,9 @@
-[1797522608.24] LOGIN ok Linux privacy_feature True impls [['privacy_mode_impl_linux', 'privacy_mode_impl_mag_tip']] displays ['1024x768']
-[1797522611.28] DONE 1 login
-[1797522611.72] PRIVACY PrvOnSucceeded '' privacy_mode_impl_linux
-[1797522611.72] PRIVACY reply in 0.03s
-[1797522611.72] DONE 2 on
-[1797522620.41] PRIVACY PrvOffSucceeded '' privacy_mode_impl_linux
-[1797522620.41] PRIVACY reply in 0.36s
-[1797522620.41] DONE 3 off
-[1797522623.74] DONE 4 close
+[1797524748.54] LOGIN ok Linux privacy_feature True impls [['privacy_mode_impl_linux', 'privacy_mode_impl_mag_tip']] displays ['1024x768']
+[1797524751.55] DONE 1 login
+[1797524751.97] PRIVACY PrvOnSucceeded '' privacy_mode_impl_linux
+[1797524751.97] PRIVACY reply in 0.03s
+[1797524751.97] DONE 2 on
+[1797524760.66] PRIVACY PrvOffSucceeded '' privacy_mode_impl_linux
+[1797524760.66] PRIVACY reply in 0.21s
+[1797524760.66] DONE 3 off
+[1797524763.97] DONE 4 close

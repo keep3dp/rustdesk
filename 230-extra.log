@@ -1,0 +1,15 @@
+### another program resets the gamma while privacy mode is on
+[1797524748.54] LOGIN ok Linux privacy_feature True impls [['privacy_mode_impl_linux', 'privacy_mode_impl_mag_tip']] displays ['1024x768']
+[1797524751.55] DONE 1 login
+[1797524751.97] PRIVACY PrvOnSucceeded '' privacy_mode_impl_linux
+[1797524751.97] PRIVACY reply in 0.03s
+[1797524751.97] DONE 2 on
+SCREEN gamma-on BLACK CRC samples=82 unique=2 top=     82 0x4c4126bf       1  
+CRC samples=21 unique=2 top=     21 0x4c4126bf       1  
+SCREEN gamma-rewritten BLACK CRC samples=82 unique=2 top=     82 0x4c4126bf       1  
+[1797524760.66] PRIVACY PrvOffSucceeded '' privacy_mode_impl_linux
+[1797524760.66] PRIVACY reply in 0.21s
+[1797524760.66] DONE 3 off
+SCREEN gamma-off SHOWN CRC samples=97 unique=5 top=     38 0xec202755      20 0xe8f0a986      20 0x07c78188 
+[1797524763.97] DONE 4 close
+exit=0 16:26:06
