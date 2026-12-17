@@ -1,20 +1,57 @@
 {
  "case": "cursor",
  "checks": {
-  "after_disconnect": {
-   "t": 5.035,
+  "baseline": {
+   "t": 3.187,
+   "lctrl_down": true
+  },
+  "control_down": {
+   "t": 4.192,
+   "lctrl_down": true
+  },
+  "control_up": {
+   "t": 5.197,
    "lctrl_down": false
   },
+  "held": {
+   "t": 6.203,
+   "lctrl_down": true
+  },
+  "after_revoke": {
+   "t": 8.208,
+   "lctrl_down": true
+  },
+  "after_up_while_revoked": {
+   "t": 9.213,
+   "lctrl_down": true
+  },
+  "after_restore": {
+   "t": 11.218,
+   "lctrl_down": true
+  },
+  "after_restore_20s": {
+   "t": 31.222,
+   "lctrl_down": true
+  },
+  "released_after_s": null,
+  "after_long_wait": {
+   "t": 425.538,
+   "lctrl_down": true
+  },
+  "after_disconnect": {
+   "t": 430.542,
+   "lctrl_down": true
+  },
   "after_disconnect_20s": {
-   "t": 25.038,
-   "lctrl_down": false
+   "t": 450.548,
+   "lctrl_down": true
   }
  },
  "permissions": {
   "e2eA": []
  },
  "frames": {
-  "e2eA": 0
+  "e2eA": 45
  },
  "cm_clients": [
   {
@@ -28,32 +65,112 @@
    "fake CM listening on /tmp/RustDesk-1000/ipc_cm"
   ],
   [
-   0.02,
-   "watcher: LCtrl async state up at start"
+   0.025,
+   "watcher: LCtrl async state DOWN at start"
   ],
   [
-   0.051,
-   "cm[0] <- Login peer_id=e2eA keyboard=True authorized=False"
-  ],
-  [
-   0.051,
+   0.124,
    "cm[0] server connected to the fake CM"
   ],
   [
-   1.027,
+   0.136,
+   "e2eA: logged in (show_remote_cursor=True)"
+  ],
+  [
+   0.137,
+   "cm[0] <- Login peer_id=e2eA keyboard=True authorized=True"
+  ],
+  [
+   0.187,
+   "holder: e2eA; keyboard permission toggled for e2eA"
+  ],
+  [
+   3.191,
+   "check baseline: LCtrl DOWN"
+  ],
+  [
+   3.192,
+   "e2eA: sent LCtrl down (map mode, chr 0x25)"
+  ],
+  [
+   4.196,
+   "check control_down: LCtrl DOWN"
+  ],
+  [
+   4.197,
+   "e2eA: sent LCtrl up (map mode, chr 0x25)"
+  ],
+  [
+   4.199,
+   "watcher: LCtrl async state -> up"
+  ],
+  [
+   5.202,
+   "check control_up: LCtrl up"
+  ],
+  [
+   5.203,
+   "e2eA: sent LCtrl down (map mode, chr 0x25)"
+  ],
+  [
+   5.222,
+   "watcher: LCtrl async state -> DOWN"
+  ],
+  [
+   6.207,
+   "check held: LCtrl DOWN"
+  ],
+  [
+   6.207,
+   "cm[0] -> {\"t\":\"SwitchPermission\",\"c\":{\"name\":\"keyboard\",\"enabled\":false}}"
+  ],
+  [
+   8.212,
+   "check after_revoke: LCtrl DOWN"
+  ],
+  [
+   8.213,
+   "e2eA: sent LCtrl up (map mode, chr 0x25)"
+  ],
+  [
+   9.217,
+   "check after_up_while_revoked: LCtrl DOWN"
+  ],
+  [
+   9.217,
+   "cm[0] -> {\"t\":\"SwitchPermission\",\"c\":{\"name\":\"keyboard\",\"enabled\":true}}"
+  ],
+  [
+   11.221,
+   "check after_restore: LCtrl DOWN"
+  ],
+  [
+   31.225,
+   "check after_restore_20s: LCtrl DOWN"
+  ],
+  [
+   31.23,
+   "LCtrl still down: waiting up to 420 s after it went down"
+  ],
+  [
+   425.542,
+   "check after_long_wait: LCtrl DOWN"
+  ],
+  [
+   426.026,
    "cm[0] <- Close"
   ],
   [
-   1.027,
+   426.028,
    "cm[0] socket closed"
   ],
   [
-   5.038,
-   "check after_disconnect: LCtrl up"
+   430.548,
+   "check after_disconnect: LCtrl DOWN"
   ],
   [
-   25.042,
-   "check after_disconnect_20s: LCtrl up"
+   450.552,
+   "check after_disconnect_20s: LCtrl DOWN"
   ]
  ]
 }

@@ -1,11 +1,31 @@
 + ssh -o StrictHostKeyChecking=no -o UserKnownHostsFile=/dev/null -o LogLevel=ERROR -o ConnectTimeout=5 -i /home/runner/w/vmkey -p 2222 root@127.0.0.1 'cd /root/e2e &&  E2E_KEYS=evdev E2E_CM_UID=$(id -u alice) RD_PW=e2eRDpw7 timeout 900 python3 case.py --case cursor --out /root/e2e/base-cursor.json'
     0.015 fake CM listening on /tmp/RustDesk-1000/ipc_cm
-    0.020 watcher: LCtrl async state up at start
-    0.051 cm[0] <- Login peer_id=e2eA keyboard=True authorized=False
-    0.051 cm[0] server connected to the fake CM
+    0.025 watcher: LCtrl async state DOWN at start
+    0.124 cm[0] server connected to the fake CM
+    0.136 e2eA: logged in (show_remote_cursor=True)
+    0.137 cm[0] <- Login peer_id=e2eA keyboard=True authorized=True
+    0.187 holder: e2eA; keyboard permission toggled for e2eA
+    3.191 check baseline: LCtrl DOWN
+    3.192 e2eA: sent LCtrl down (map mode, chr 0x25)
+    4.196 check control_down: LCtrl DOWN
+    4.197 e2eA: sent LCtrl up (map mode, chr 0x25)
+    4.199 watcher: LCtrl async state -> up
+    5.202 check control_up: LCtrl up
+    5.203 e2eA: sent LCtrl down (map mode, chr 0x25)
+    5.222 watcher: LCtrl async state -> DOWN
+    6.207 check held: LCtrl DOWN
+    6.207 cm[0] -> {"t":"SwitchPermission","c":{"name":"keyboard","enabled":false}}
+    8.212 check after_revoke: LCtrl DOWN
+    8.213 e2eA: sent LCtrl up (map mode, chr 0x25)
+    9.217 check after_up_while_revoked: LCtrl DOWN
+    9.217 cm[0] -> {"t":"SwitchPermission","c":{"name":"keyboard","enabled":true}}
+   11.221 check after_restore: LCtrl DOWN
+   31.225 check after_restore_20s: LCtrl DOWN
+   31.230 LCtrl still down: waiting up to 420 s after it went down
+  425.542 check after_long_wait: LCtrl DOWN
+  426.026 cm[0] <- Close
 Exception in thread Thread-3 (reader):
-    1.027 cm[0] <- Close
-    1.027 cm[0] socket closed
+  426.028 cm[0] socket closed
 Traceback (most recent call last):
   File "/usr/lib/python3.14/threading.py", line 1082, in _bootstrap_inner
     self._context.run(self.run)
@@ -20,15 +40,5 @@ Traceback (most recent call last):
     self.sock.sendall(frame(msg.SerializeToString()))
     ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 OSError: [Errno 9] Bad file descriptor
-    5.038 check after_disconnect: LCtrl up
-   25.042 check after_disconnect_20s: LCtrl up
-Traceback (most recent call last):
-  File "/root/e2e/case.py", line 590, in <module>
-    main()
-    ~~~~^^
-  File "/root/e2e/case.py", line 499, in main
-    a.log_in()
-    ~~~~~~~~^^
-  File "/root/e2e/case.py", line 430, in log_in
-    raise RuntimeError(f"{self.name}: login error {self.login_error}")
-RuntimeError: e2eA: login error Wrong Password
+  430.548 check after_disconnect: LCtrl DOWN
+  450.552 check after_disconnect_20s: LCtrl DOWN
