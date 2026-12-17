@@ -1,0 +1,27 @@
+no picker answered
+[1797524761.40] LOGIN ok Linux privacy_feature True impls [['privacy_mode_impl_linux', 'privacy_mode_impl_mag_tip']] displays ['1024x768']
+[1797524764.41] DONE 1 login
+[1797524770.99] PRIVACY PrvOnSucceeded '' privacy_mode_impl_linux
+[1797524770.99] PRIVACY reply in 0.07s
+[1797524770.99] DONE 2 on
+SCREEN killed-on BLACK mean=2.7844e-05
+INPUT killed-on: 0 physical events reached a reader
+16:26:15.030389457
+[1797524775.05] EOF peer closed the connection
+[1797524775.05] DONE 3 pump 2
+INPUT killed-2s: 2 physical events reached a reader
+SCREEN killed-5s SHOWN mean=0.504079
+[1797524783.18] DONE 4 close
+159727 sudo -E XDG_RUNTIME_DIR=/run/user/1000 -u alice /usr/share/rustdesk/rustdesk --server
+159729 /usr/share/rustdesk/rustdesk --server
+[2026-12-17 16:21:31.949303 +00:00] INFO [src/server/uinput/privacy.rs:66] Privacy mode: blocked 3 local input devices
+[2026-12-17 16:21:35.677409 +00:00] INFO [src/server/uinput/privacy.rs:84] Privacy mode: released local input
+[2026-12-17 16:25:21.049858 +00:00] INFO [src/server/uinput/privacy.rs:66] Privacy mode: blocked 3 local input devices
+[2026-12-17 16:25:31.194932 +00:00] INFO [src/server/uinput/privacy.rs:84] Privacy mode: released local input
+[2026-12-17 16:26:10.956311 +00:00] INFO [src/server/uinput/privacy.rs:66] Privacy mode: blocked 3 local input devices
+[2026-12-17 16:26:15.037311 +00:00] INFO [src/server/uinput/privacy.rs:84] Privacy mode: released local input
+[2026-12-17 15:21:05.207025 +00:00] INFO [src/privacy_mode/linux/kwin.rs:38] Privacy mode: unavailable on KWin with DRM screen capture
+[2026-12-17 15:31:40.606989 +00:00] INFO [src/privacy_mode/linux/kwin.rs:38] Privacy mode: unavailable on KWin with DRM screen capture
+[2026-12-17 15:52:53.509587 +00:00] INFO [src/privacy_mode/linux/kwin.rs:38] Privacy mode: unavailable on KWin with DRM screen capture
+[2026-12-17 16:26:15.499304 +00:00] INFO [src/privacy_mode/linux/kwin.rs:84] Privacy mode: unloaded a stale KWin script
+exit=0 16:26:26

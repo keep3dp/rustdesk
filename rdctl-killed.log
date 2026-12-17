@@ -1,8 +1,8 @@
-[1797522610.14] MSGBOX nook-nocancel-hasclose Wayland Please Select the screen to be shared(Operate on the peer side).
-[1797522616.50] EOF peer closed the connection
-[1797522616.50] DONE 1 login
-[1797522616.55] NOCONN on
-[1797522616.55] DONE 2 on
-[1797522620.33] NOCONN pump 2
-[1797522620.33] DONE 3 pump 2
-[1797522627.95] DONE 4 close
+[1797524761.40] LOGIN ok Linux privacy_feature True impls [['privacy_mode_impl_linux', 'privacy_mode_impl_mag_tip']] displays ['1024x768']
+[1797524764.41] DONE 1 login
+[1797524770.99] PRIVACY PrvOnSucceeded '' privacy_mode_impl_linux
+[1797524770.99] PRIVACY reply in 0.07s
+[1797524770.99] DONE 2 on
+[1797524775.05] EOF peer closed the connection
+[1797524775.05] DONE 3 pump 2
+[1797524783.18] DONE 4 close
