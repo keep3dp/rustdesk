@@ -1,9 +1,9 @@
-[1797522584.89] LOGIN ok Linux privacy_feature True impls [['privacy_mode_impl_linux', 'privacy_mode_impl_mag_tip']] displays ['1024x768']
-[1797522587.90] DONE 1 login
-[1797522588.33] PRIVACY PrvOnSucceeded '' privacy_mode_impl_linux
-[1797522588.33] PRIVACY reply in 0.03s
-[1797522588.33] DONE 2 on
-[1797522593.94] EOF peer closed the connection
-[1797522593.94] NOCONN pump 2
-[1797522593.94] DONE 3 pump 2
-[1797522603.44] DONE 4 close
+[1797524725.10] LOGIN ok Linux privacy_feature True impls [['privacy_mode_impl_linux', 'privacy_mode_impl_mag_tip']] displays ['1024x768']
+[1797524728.10] DONE 1 login
+[1797524728.53] PRIVACY PrvOnSucceeded '' privacy_mode_impl_linux
+[1797524728.53] PRIVACY reply in 0.02s
+[1797524728.53] DONE 2 on
+[1797524734.17] EOF peer closed the connection
+[1797524734.17] NOCONN pump 2
+[1797524734.17] DONE 3 pump 2
+[1797524743.68] DONE 4 close

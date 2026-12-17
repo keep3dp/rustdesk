@@ -1,0 +1,32 @@
+[1797524725.10] LOGIN ok Linux privacy_feature True impls [['privacy_mode_impl_linux', 'privacy_mode_impl_mag_tip']] displays ['1024x768']
+[1797524728.10] DONE 1 login
+[1797524728.53] PRIVACY PrvOnSucceeded '' privacy_mode_impl_linux
+[1797524728.53] PRIVACY reply in 0.02s
+[1797524728.53] DONE 2 on
+SCREEN killed-on BLACK CRC samples=82 unique=2 top=     82 0x4c4126bf       1  
+INPUT killed-on: 0 physical events reached a reader
+16:25:34.172895106
+[1797524734.17] EOF peer closed the connection
+[1797524734.17] NOCONN pump 2
+[1797524734.17] DONE 3 pump 2
+INPUT killed-2s: 2 physical events reached a reader
+SCREEN killed-5s SHOWN CRC samples=95 unique=5 top=     38 0x45f4b43f      37 0x41243aec      19 0xaac39c31 
+[1797524743.68] DONE 4 close
+183735 sudo -E XDG_RUNTIME_DIR=/run/user/1000 -u alice /usr/share/rustdesk/rustdesk --server
+183737 /usr/share/rustdesk/rustdesk --server
+[2026-12-17 15:49:18.930586 +00:00] INFO [src/server/uinput/privacy.rs:66] Privacy mode: blocked 3 local input devices
+[2026-12-17 15:49:30.579889 +00:00] INFO [src/server/uinput/privacy.rs:84] Privacy mode: released local input
+[2026-12-17 16:24:59.037641 +00:00] INFO [src/server/uinput/privacy.rs:66] Privacy mode: blocked 3 local input devices
+[2026-12-17 16:25:10.708958 +00:00] INFO [src/server/uinput/privacy.rs:84] Privacy mode: released local input
+[2026-12-17 15:17:08.217674 +00:00] WARN [src/privacy_mode/linux.rs:118] Privacy mode: stale state check failed: X11 setup failed: 'Authorization required, but no authorization protocol specified
+[2026-12-17 15:17:19.797297 +00:00] WARN [src/privacy_mode/linux.rs:118] Privacy mode: stale state check failed: X11 setup failed: 'Authorization required, but no authorization protocol specified
+[2026-12-17 15:17:32.382128 +00:00] INFO [src/privacy_mode/linux/x11.rs:25] Privacy mode: X11 gamma unavailable: X11 setup failed: 'Authorization required, but no authorization protocol specified
+[2026-12-17 15:18:01.729924 +00:00] WARN [src/privacy_mode/linux.rs:118] Privacy mode: stale state check failed: X11 setup failed: 'Authorization required, but no authorization protocol specified
+[2026-12-17 15:18:15.026110 +00:00] INFO [src/privacy_mode/linux/x11.rs:25] Privacy mode: X11 gamma unavailable: X11 setup failed: 'Authorization required, but no authorization protocol specified
+[2026-12-17 15:27:46.235882 +00:00] WARN [src/privacy_mode/linux.rs:118] Privacy mode: stale state check failed: X11 setup failed: 'Authorization required, but no authorization protocol specified
+[2026-12-17 15:28:00.574196 +00:00] INFO [src/privacy_mode/linux/x11.rs:25] Privacy mode: X11 gamma unavailable: X11 setup failed: 'Authorization required, but no authorization protocol specified
+[2026-12-17 15:28:30.183974 +00:00] WARN [src/privacy_mode/linux.rs:118] Privacy mode: stale state check failed: X11 setup failed: 'Authorization required, but no authorization protocol specified
+[2026-12-17 15:28:43.433457 +00:00] INFO [src/privacy_mode/linux/x11.rs:25] Privacy mode: X11 gamma unavailable: X11 setup failed: 'Authorization required, but no authorization protocol specified
+[2026-12-17 15:49:54.519759 +00:00] INFO [src/privacy_mode/linux/x11.rs:40] Privacy mode: restored the gamma ramp of CRTC 62
+[2026-12-17 16:25:34.964504 +00:00] INFO [src/privacy_mode/linux/x11.rs:46] Privacy mode: restored the gamma ramp of CRTC 62
+exit=0 16:25:46
