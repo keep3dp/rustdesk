@@ -845,3 +845,4 @@ Arch Linux 7.3.9-arch1-1 (ttyS0)
 
 archlinux login: [   81.409603] cloud-init[393]: Cloud-init v. 26.2.1 running 'modules:final' at Thu, 17 Dec 2026 15:05:07 +0000. Up 81.40 seconds.
 [   81.428245] cloud-init[393]: Cloud-init v. 26.2.1 finished at Thu, 17 Dec 2026 15:05:07 +0000. Datasource DataSourceNoCloud [seed=/dev/vdb].  Up 81.42 seconds
+[ 4881.669197][    C0] [drm:vkms_crtc_handle_vblank_timeout [vkms]] *ERROR* vkms failure on handling vblank
