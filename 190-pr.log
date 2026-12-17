@@ -1,0 +1,25 @@
+Running as unit: rdrebuild.service; invocation ID: 0d505d2f89ba4f64a1c23e6ed67f2f12
+Thu Dec 17 04:22:28 PM UTC 2026
+    Finished `release` profile [optimized] target(s) in 1m 42s
+Thu Dec 17 04:24:11 PM UTC 2026
+eabf22d9acc8742a888e099b2620e0f2e611b034b1ea7326214111e58325cf92  /root/lib-pr.so
++ echo BUILD-DONE
+BUILD-DONE
+eabf22d9acc8742a888e099b2620e0f2e611b034b1ea7326214111e58325cf92  /usr/share/rustdesk/lib/librustdesk.so
+Done!
+active
+181233 /usr/bin/rustdesk --service
+181283 sudo -E XDG_RUNTIME_DIR=/run/user/1000 -u alice /usr/share/rustdesk/rustdesk --server
+181285 /usr/share/rustdesk/rustdesk --server
+181292 /usr/share/rustdesk/rustdesk --tray
+1
+ipc_drm
+ipc_service
+ipc_service.pid
+ipc_uinput_control
+ipc_uinput_control.pid
+ipc_uinput_keyboard
+ipc_uinput_keyboard.pid
+ipc_uinput_mouse
+ipc_uinput_mouse.pid
+exit=0 16:24:43
