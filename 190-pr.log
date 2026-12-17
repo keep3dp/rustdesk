@@ -1,0 +1,26 @@
+    "name": "Virtual-1",
+Running as unit: rdrebuild.service; invocation ID: 134e022f856f459f82acde7aa2654aa2
+Thu Dec 17 04:22:29 PM UTC 2026
+    Finished `release` profile [optimized] target(s) in 1m 39s
+Thu Dec 17 04:24:08 PM UTC 2026
+a436edb359d6e4b50619bb7c894dd0e57fab382a98011614478a1a07fd9c7e74  /root/lib-pr.so
++ echo BUILD-DONE
+BUILD-DONE
+a436edb359d6e4b50619bb7c894dd0e57fab382a98011614478a1a07fd9c7e74  /usr/share/rustdesk/lib/librustdesk.so
+Done!
+active
+190596 /usr/bin/rustdesk --service
+190644 sudo -E XDG_RUNTIME_DIR=/run/user/1000 -u alice /usr/share/rustdesk/rustdesk --server
+190647 /usr/share/rustdesk/rustdesk --server
+190654 /usr/share/rustdesk/rustdesk --tray
+1
+ipc_drm
+ipc_service
+ipc_service.pid
+ipc_uinput_control
+ipc_uinput_control.pid
+ipc_uinput_keyboard
+ipc_uinput_keyboard.pid
+ipc_uinput_mouse
+ipc_uinput_mouse.pid
+exit=0 16:24:41
