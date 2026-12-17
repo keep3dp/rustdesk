@@ -1,0 +1,31 @@
+### windows that stack high while privacy mode is on
+no picker answered
+[1797524851.47] LOGIN ok Linux privacy_feature True impls [['privacy_mode_impl_linux', 'privacy_mode_impl_mag_tip']] displays ['1024x768']
+[1797524854.47] DONE 1 login
+no picker answered
+[1797524871.54] PRIVACY PrvOnSucceeded '' privacy_mode_impl_linux
+[1797524871.54] PRIVACY reply in 0.08s
+[1797524871.54] DONE 2 on
+SCREEN stack-on BLACK mean=2.7844e-05
+SCREEN stack-x11popup BLACK mean=2.7844e-05
+SCREEN stack-notify BLACK mean=2.79499e-05
+[1797524881.36] FRAME stack-remote 1024x768 mean=0.4818 age=0.1s frames 23
+[1797524881.36] DONE 3 shot stack-remote
+[1797524881.82] PRIVACY PrvOffSucceeded '' privacy_mode_impl_linux
+[1797524881.82] PRIVACY reply in 0.05s
+[1797524881.82] DONE 4 off
+SCREEN stack-off SHOWN mean=0.505934
+[1797524889.07] DONE 5 close
+highlightwindow overview tileseditor windowview <- effects loaded after off
+### DRM capture: KWin privacy mode is not offered
+no picker answered
+[1797524907.83] LOGIN ok Linux privacy_feature False impls [] displays ['1920x1080', '1024x768']
+[1797524910.83] DONE 1 login
+[1797524918.52] DONE 2 close
+[2026-12-17 16:28:01.800255 +00:00] INFO [src/server/uinput/privacy.rs:84] Privacy mode: released local input
+[2026-12-17 15:21:05.207025 +00:00] INFO [src/privacy_mode/linux/kwin.rs:38] Privacy mode: unavailable on KWin with DRM screen capture
+[2026-12-17 15:31:40.606989 +00:00] INFO [src/privacy_mode/linux/kwin.rs:38] Privacy mode: unavailable on KWin with DRM screen capture
+[2026-12-17 15:52:53.509587 +00:00] INFO [src/privacy_mode/linux/kwin.rs:38] Privacy mode: unavailable on KWin with DRM screen capture
+[2026-12-17 16:26:15.499304 +00:00] INFO [src/privacy_mode/linux/kwin.rs:84] Privacy mode: unloaded a stale KWin script
+[2026-12-17 16:28:27.739287 +00:00] INFO [src/privacy_mode/linux/kwin.rs:38] Privacy mode: unavailable on KWin with DRM screen capture
+exit=0 16:28:57
