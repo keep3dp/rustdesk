@@ -1,0 +1,29 @@
+[1797524719.68] LOGIN ok Linux privacy_feature True impls [['privacy_mode_impl_linux', 'privacy_mode_impl_mag_tip']] displays ['1024x768']
+[1797524722.72] DONE 1 login
+[1797524723.20] PRIVACY PrvOnSucceeded '' privacy_mode_impl_linux
+[1797524723.20] PRIVACY reply in 0.05s
+[1797524723.20] DONE 2 on
+SCREEN killed-on BLACK CRC samples=89 unique=2 top=     89 0x4c4126bf       1  
+INPUT killed-on: 0 physical events reached a reader
+16:25:28.704273859
+[1797524728.70] EOF peer closed the connection
+[1797524728.70] DONE 3 pump 2
+INPUT killed-2s: 2 physical events reached a reader
+SCREEN killed-5s SHOWN CRC samples=119 unique=8 top=     50 0xde89ead8      36 0xd3d29125      19 0xee867fc2 
+[1797524738.23] DONE 4 close
+191975 sudo -E XDG_RUNTIME_DIR=/run/user/1000 -u alice /usr/share/rustdesk/rustdesk --server
+191977 /usr/share/rustdesk/rustdesk --server
+[2026-12-17 15:28:02.759481 +00:00] INFO [src/server/uinput/privacy.rs:47] Privacy mode: blocked 3 local input devices
+[2026-12-17 15:28:02.799652 +00:00] INFO [src/server/uinput/privacy.rs:63] Privacy mode: released local input
+[2026-12-17 15:28:32.331494 +00:00] INFO [src/server/uinput/privacy.rs:47] Privacy mode: blocked 3 local input devices
+[2026-12-17 15:28:32.372626 +00:00] INFO [src/server/uinput/privacy.rs:63] Privacy mode: released local input
+[2026-12-17 15:28:58.820530 +00:00] INFO [src/server/uinput/privacy.rs:47] Privacy mode: blocked 3 local input devices
+[2026-12-17 15:28:58.857737 +00:00] INFO [src/server/uinput/privacy.rs:63] Privacy mode: released local input
+[2026-12-17 15:49:12.362624 +00:00] INFO [src/server/uinput/privacy.rs:66] Privacy mode: blocked 3 local input devices
+[2026-12-17 15:49:24.162847 +00:00] INFO [src/server/uinput/privacy.rs:84] Privacy mode: released local input
+[2026-12-17 16:24:54.148498 +00:00] INFO [src/server/uinput/privacy.rs:66] Privacy mode: blocked 3 local input devices
+[2026-12-17 16:25:05.692077 +00:00] INFO [src/server/uinput/privacy.rs:84] Privacy mode: released local input
+[2026-12-17 15:16:57.661890 +00:00] INFO [src/privacy_mode/linux/wayland.rs:314] Privacy mode: Wayland gamma unavailable: Could not find wayland compositor
+[2026-12-17 15:17:54.799318 +00:00] INFO [src/privacy_mode/linux/wayland.rs:314] Privacy mode: Wayland gamma unavailable: Could not find wayland compositor
+[2026-12-17 15:50:14.388124 +00:00] ERROR [src/privacy_mode/linux.rs:278] Privacy mode turned off: output 60 can no longer be blacked out
+exit=0 16:25:41
