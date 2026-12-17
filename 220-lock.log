@@ -1,0 +1,62 @@
+session 1
+no picker answered
+[1797524806.96] LOGIN ok Linux privacy_feature True impls [['privacy_mode_impl_linux', 'privacy_mode_impl_mag_tip']] displays ['1024x768']
+[1797524809.97] DONE 1 login lock
+[1797524816.55] PRIVACY PrvOnSucceeded '' privacy_mode_impl_linux
+[1797524816.55] PRIVACY reply in 0.07s
+[1797524816.55] DONE 2 on
+SCREEN lock-on BLACK mean=2.7844e-05
+[1797524820.81] DONE 3 close
+1797524819.618090835 mean=2.7844e-05 locked=no
+1797524819.838645048 mean=2.7844e-05 locked=no
+1797524820.066336526 mean=2.7844e-05 locked=no
+1797524820.291479819 mean=2.7844e-05 locked=no
+1797524820.510199360 mean=2.7844e-05 locked=yes
+1797524820.737561808 mean=2.7844e-05 locked=yes
+1797524821.040878015 mean=2.7844e-05 locked=yes
+1797524821.410012301 mean=0 locked=yes
+1797524821.808664978 mean=0.482424 locked=yes  <- first SHOWN
+1797524822.163222056 mean=0.484937 locked=yes
+1797524822.480422502 mean=0.486157 locked=yes
+1797524822.692143516 mean=0.486157 locked=yes
+1797524822.897023438 mean=0.486157 locked=yes
+1797524823.115041623 mean=0.486157 locked=yes
+1797524823.318499349 mean=0.486157 locked=yes
+1797524823.527753110 mean=0.486157 locked=yes
+1797524823.751623632 mean=0.486157 locked=yes
+1797524823.960307623 mean=0.486157 locked=yes
+1797524824.176384650 mean=0.486157 locked=yes
+1797524824.380856099 mean=0.486157 locked=yes
+1797524824.588863927 mean=0.486157 locked=yes
+1797524824.802326630 mean=0.486157 locked=yes
+1797524825.006903185 mean=0.486157 locked=yes
+1797524825.233289941 mean=0.486157 locked=yes
+1797524825.438088641 mean=0.486157 locked=yes
+1797524825.639297903 mean=0.486157 locked=yes
+1797524825.865135032 mean=0.486157 locked=yes
+1797524826.074181535 mean=0.486157 locked=yes
+1797524826.290500286 mean=0.486157 locked=yes
+1797524826.497662172 mean=0.486157 locked=yes
+1797524826.708135174 mean=0.486157 locked=yes
+1797524826.921039997 mean=0.486157 locked=yes
+1797524827.123593990 mean=0.486157 locked=yes
+1797524827.347908892 mean=0.486157 locked=yes
+1797524827.554085246 mean=0.486157 locked=yes
+1797524827.776438589 mean=0.486157 locked=yes
+1797524827.985464738 mean=0.486157 locked=yes
+1797524828.201456913 mean=0.486157 locked=yes
+1797524828.414885130 mean=0.486157 locked=yes
+1797524828.627033956 mean=0.486157 locked=yes
+SCREEN lock-after SHOWN mean=0.486157
+LockedHint=yes
+[2026-12-17 16:21:38.507457 +00:00] INFO [src/server/connection.rs:6962] drop wakelock
+[2026-12-17 16:25:09.562314 +00:00] INFO [src/platform/mod.rs:142] new wakelock, require display on: true
+[2026-12-17 16:25:10.459794 +00:00] INFO [src/server/connection.rs:5114] Option update: OptionMessage { image_quality: NotSet, lock_after_session_end: NotSet, show_remote_cursor: NotSet, privacy_mode: NotSet, block_input: NotSet, custom_image_quality: 0, disable_audio: Yes, disable_clipboard: NotSet, enable_file_transfer: NotSet, supported_decoding: MessageField(Some(SupportedDecoding { ability_vp9: 0, ability_h264: 0, ability_h265: 0, prefer: VP8, ability_vp8: 1, ability_av1: 0, i444: MessageField(None), prefer_chroma: I420, special_fields: SpecialFields { unknown_fields: UnknownFields { fields: None }, cached_size: CachedSize { size: 0 } } })), custom_fps: 0, disable_keyboard: NotSet, follow_remote_cursor: NotSet, follow_remote_window: NotSet, disable_camera: NotSet, terminal_persistent: NotSet, show_my_cursor: NotSet, special_fields: SpecialFields { unknown_fields: UnknownFields { fields: None }, cached_size: CachedSize { size: 0 } } }
+[2026-12-17 16:25:36.782838 +00:00] INFO [src/server/connection.rs:6962] drop wakelock
+[2026-12-17 16:26:00.479492 +00:00] INFO [src/platform/mod.rs:142] new wakelock, require display on: true
+[2026-12-17 16:26:01.388498 +00:00] INFO [src/server/connection.rs:5114] Option update: OptionMessage { image_quality: NotSet, lock_after_session_end: NotSet, show_remote_cursor: NotSet, privacy_mode: NotSet, block_input: NotSet, custom_image_quality: 0, disable_audio: Yes, disable_clipboard: NotSet, enable_file_transfer: NotSet, supported_decoding: MessageField(Some(SupportedDecoding { ability_vp9: 0, ability_h264: 0, ability_h265: 0, prefer: VP8, ability_vp8: 1, ability_av1: 0, i444: MessageField(None), prefer_chroma: I420, special_fields: SpecialFields { unknown_fields: UnknownFields { fields: None }, cached_size: CachedSize { size: 0 } } })), custom_fps: 0, disable_keyboard: NotSet, follow_remote_cursor: NotSet, follow_remote_window: NotSet, disable_camera: NotSet, terminal_persistent: NotSet, show_my_cursor: NotSet, special_fields: SpecialFields { unknown_fields: UnknownFields { fields: None }, cached_size: CachedSize { size: 0 } } }
+[2026-12-17 16:26:15.499304 +00:00] INFO [src/privacy_mode/linux/kwin.rs:84] Privacy mode: unloaded a stale KWin script
+[2026-12-17 16:26:46.049072 +00:00] INFO [src/platform/mod.rs:142] new wakelock, require display on: true
+[2026-12-17 16:26:46.936413 +00:00] INFO [src/server/connection.rs:5114] Option update: OptionMessage { image_quality: NotSet, lock_after_session_end: Yes, show_remote_cursor: NotSet, privacy_mode: NotSet, block_input: NotSet, custom_image_quality: 0, disable_audio: Yes, disable_clipboard: NotSet, enable_file_transfer: NotSet, supported_decoding: MessageField(Some(SupportedDecoding { ability_vp9: 0, ability_h264: 0, ability_h265: 0, prefer: VP8, ability_vp8: 1, ability_av1: 0, i444: MessageField(None), prefer_chroma: I420, special_fields: SpecialFields { unknown_fields: UnknownFields { fields: None }, cached_size: CachedSize { size: 0 } } })), custom_fps: 0, disable_keyboard: NotSet, follow_remote_cursor: NotSet, follow_remote_window: NotSet, disable_camera: NotSet, terminal_persistent: NotSet, show_my_cursor: NotSet, special_fields: SpecialFields { unknown_fields: UnknownFields { fields: None }, cached_size: CachedSize { size: 0 } } }
+[2026-12-17 16:27:00.800051 +00:00] INFO [src/server/connection.rs:6962] drop wakelock
+exit=0 16:27:13
