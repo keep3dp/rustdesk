@@ -1,10 +1,5 @@
-Dec 17 16:12:48 ubuntu rustdesk[10365]: [2026-12-17T16:12:48Z INFO  librustdesk::server::uinput::service] start uinput control service
-Dec 17 16:12:48 ubuntu rustdesk[10365]: [2026-12-17T16:12:48Z INFO  librustdesk::server::uinput::service] start uinput keyboard service
-Dec 17 16:12:48 ubuntu rustdesk[10365]: [2026-12-17T16:12:48Z INFO  librustdesk::server::uinput::service] start uinput mouse service
-Dec 17 16:12:48 ubuntu rustdesk[10365]: [2026-12-17T16:12:48Z INFO  librustdesk::ipc] Started ipc_uinput_keyboard server at path: /tmp/RustDesk-service/ipc_uinput_keyboard
-Dec 17 16:12:48 ubuntu rustdesk[10365]: [2026-12-17T16:12:48Z INFO  librustdesk::ipc] Started ipc_uinput_mouse server at path: /tmp/RustDesk-service/ipc_uinput_mouse
-Dec 17 16:12:48 ubuntu rustdesk[10365]: [2026-12-17T16:12:48Z INFO  librustdesk::ipc] Started ipc_uinput_control server at path: /tmp/RustDesk-service/ipc_uinput_control
-Dec 17 16:12:48 ubuntu rustdesk[10365]: [2026-12-17T16:12:48Z INFO  librustdesk::server::uinput::service] Create uinput mouce with rng_x: (0, 1920), rng_y: (0, 1080)
-Dec 17 16:13:06 ubuntu rustdesk[10410]: [2026-12-17T16:13:06Z INFO  librustdesk::server::connection] #470 Connection closed: Reset by the peer
-Dec 17 16:13:34 ubuntu rustdesk[10410]: [2026-12-17T16:13:34Z INFO  librustdesk::server::connection] #471 Connection closed: Reset by the peer
-Dec 17 16:14:02 ubuntu rustdesk[10410]: [2026-12-17T16:14:02Z INFO  librustdesk::server::connection] #472 Connection closed: Reset by the peer
+Dec 17 16:34:29 ubuntu rustdesk[15806]: [2026-12-17T16:34:29Z INFO  librustdesk::server::connection] #1945 Connection closed: Reset by the peer
+Dec 17 16:35:02 ubuntu rustdesk[15806]: [2026-12-17T16:35:02Z INFO  librustdesk::server::connection] Change permission keyboard -> false
+Dec 17 16:35:05 ubuntu rustdesk[15806]: [2026-12-17T16:35:05Z INFO  librustdesk::server::connection] Change permission keyboard -> true
+Dec 17 16:42:02 ubuntu rustdesk[15806]: [2026-12-17T16:42:02Z INFO  librustdesk::server::connection] #1946 Connection closed: Reset by the peer
+Dec 17 16:42:02 ubuntu rustdesk[15806]: [2026-12-17T16:42:02Z INFO  librustdesk::server::connection] #1947 Connection closed: Reset by the peer
