@@ -1,0 +1,41 @@
+### a gamma tool holds the outputs: privacy mode refuses before asking Hyprland
+185775 gammastep -P -O 4000
+[1797524767.62] LOGIN ok Linux privacy_feature True impls [['privacy_mode_impl_linux', 'privacy_mode_impl_mag_tip']] displays ['1024x768']
+[1797524770.62] DONE 1 login
+[1797524771.06] PRIVACY PrvOnFailed 'gammastep controls the screen colours; close it to use privacy mode' privacy_mode_impl_linux
+[1797524771.06] PRIVACY reply in 0.03s
+[1797524771.06] DONE 2 on
+SCREEN tool-on SHOWN CRC samples=111 unique=4 top=     60 0xafacadac      28 0xd78c3fba      23 0x4c8b1bb3 
+### the tool is gone: privacy mode works on the same outputs
+[1797524778.06] PRIVACY PrvOnSucceeded '' privacy_mode_impl_linux
+[1797524778.06] PRIVACY reply in 0.04s
+[1797524778.06] DONE 3 on
+SCREEN tool-gone-on BLACK CRC samples=108 unique=2 top=    108 0x4c4126bf       1  
+[1797524781.69] PRIVACY PrvOffSucceeded '' privacy_mode_impl_linux
+[1797524781.69] PRIVACY reply in 0.00s
+[1797524781.70] DONE 4 off
+SCREEN tool-gone-off SHOWN CRC samples=120 unique=4 top=     60 0xfb0fc674      44 0x3f118d4a      16 0x3ae89907 
+### a headless output appears while privacy mode is on
+[1797524788.64] PRIVACY PrvOnSucceeded '' privacy_mode_impl_linux
+[1797524788.64] PRIVACY reply in 0.05s
+[1797524788.64] DONE 5 on
+SCREEN headless-on BLACK CRC samples=106 unique=2 top=    106 0x4c4126bf       1  
+ok
+Monitor Virtual-1 (ID 0):
+Monitor HEADLESS-4 (ID 1):
+[1797524794.14] PRIVACY PrvOffUnknown '' privacy_mode_impl_linux
+[1797524796.67] DONE 6 pump 4
+SCREEN headless-after SHOWN CRC samples=120 unique=4 top=     60 0x7cdd0076      36 0x6bf8cf72      24 0xf4bb7aa9 
+INPUT headless-after: 2 physical events reached a reader
+[1797524801.28] DONE 7 close
+[2026-12-17 15:51:01.437785 +00:00] INFO [src/server/uinput/privacy.rs:84] Privacy mode: released local input (x4)
+[2026-12-17 16:25:12.729037 +00:00] INFO [src/server/uinput/privacy.rs:66] Privacy mode: blocked 3 local input devices
+[2026-12-17 16:25:24.477262 +00:00] INFO [src/server/uinput/privacy.rs:84] Privacy mode: released local input
+[2026-12-17 16:26:18.068075 +00:00] INFO [src/server/uinput/privacy.rs:66] Privacy mode: blocked 3 local input devices (x3)
+[2026-12-17 16:26:34.158101 +00:00] INFO [src/server/uinput/privacy.rs:84] Privacy mode: released local input (x4)
+[2026-12-17 15:19:09.866088 +00:00] ERROR [src/privacy_mode/linux.rs:268] Privacy mode turned off: output 73 can no longer be blacked out
+[2026-12-17 15:51:01.437767 +00:00] ERROR [src/privacy_mode/linux.rs:278] Privacy mode turned off: output 75 can no longer be blacked out
+[2026-12-17 16:26:34.158081 +00:00] ERROR [src/privacy_mode/linux.rs:288] Privacy mode turned off: output 76 can no longer be blacked out
+ok
+Monitor Virtual-1 (ID 0):
+exit=0 16:26:45
